@@ -1,0 +1,6 @@
+Extract the entire ZIP before running DeepPit.exe. Keep SDL2.dll beside it.
+Press Enter to start; A/D to move; Space to jump; J to attack; Esc to quit.
+This is a Windows x64 Release build. If Windows reports missing VCRUNTIME140.dll
+or MSVCP140.dll, install the Microsoft Visual C++ x64 Redistributable:
+https://aka.ms/vs/17/release/vc_redist.x64.exe
+To edit or debug, use Deep-Pit-fixed-source.zip and SETUP.md instead.
